@@ -1,0 +1,11 @@
+/* Overwrite scaffolded styles with simple helpers */
+.hero {
+  background: linear-gradient(135deg, rgba(0,105,95,0.12), rgba(123,31,162,0.12));
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.results-item {
+  padding: 12px 14px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 10px;
+  background: #fff;
+}
